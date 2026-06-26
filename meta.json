@@ -1,0 +1,7 @@
+{
+  "vocab_size": 4264,
+  "num_tokens": 1910150,
+  "data_file": "train_ids.bin",
+  "tokenizer_file": "tokenizer.json",
+  "dtype": "uint32"
+}
